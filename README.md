@@ -6,8 +6,7 @@ I build practical AI applications with Python, local and cloud AI models, and au
 
 <p align="center">
   <a href="https://thajmal-profile.netlify.app/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/thajmalkhan/">LinkedIn</a> ·
-  <a href="mailto:thajmalkhan123@gmail.com">Email</a>
+  <a href="https://www.linkedin.com/in/thajmalkhan/">LinkedIn</a>
 </p>
 
 ---
