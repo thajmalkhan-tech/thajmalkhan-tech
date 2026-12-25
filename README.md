@@ -38,6 +38,8 @@ A Python voice assistant designed for macOS and Windows.
 
 ### IDEA2APP | AI Application Builder
 
+[View repository](https://github.com/thajmalkhan-tech/IDEA2APP)
+
 An AI development project that turns natural language ideas into blueprints and application prototypes.
 
 - Analyse feasibility and project requirements.
