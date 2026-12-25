@@ -47,14 +47,6 @@ An AI development project that turns natural language ideas into blueprints and 
 
 **Stack:** Python, Flask, HTML, CSS, JavaScript
 
-### Andaman Vacation Vibe | Travel Website
-
-[Visit live website](https://vacationvibe.co.in/)
-
-A client website for Andaman tourism with destination pages, travel packages, booking enquiries, gallery and admin dashboard.
-
-**Stack:** Next.js, React, JavaScript
-
 ## Technical Skills
 
 - **Programming:** Python, JavaScript, HTML, CSS, SQL
