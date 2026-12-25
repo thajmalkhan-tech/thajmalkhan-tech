@@ -1,77 +1,75 @@
-<h1 align="center">Hi, I'm Thajmal Khan 👋</h1>
+# Hi, I'm Thajmal Khan 👋
 
-<h3 align="center">AI & Python Developer | AI Student | Creative Technologist</h3>
+### B.Sc. Artificial Intelligence Student | Python Developer | AI Application Builder
+
+I build practical AI applications with Python, local and cloud AI models, and automation. I enjoy turning ideas into working software and learning by building real projects.
 
 <p align="center">
-  <a href="https://thajmal-profile.netlify.app/">Portfolio</a> |
-  <a href="https://www.linkedin.com/in/thajmalkhan/">LinkedIn</a> |
-  <a href="https://github.com/thajmalkhan-tech">GitHub</a>
+  <a href="https://thajmal-profile.netlify.app/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/thajmalkhan/">LinkedIn</a> ·
+  <a href="mailto:thajmalkhan123@gmail.com">Email</a>
 </p>
 
 ---
 
 ## About Me
 
-I'm a B.Sc. student at The New College, Chennai. I build Python-based AI applications, voice assistants and automation tools using local and cloud AI models.
-
-- Currently building AI applications and learning SQL and full-stack development.
-- Interested in LLMs, AI agents and practical automation.
-- Experienced in video editing, Photoshop and digital content.
-- Open to remote AI and Python internships and entry-level roles.
-- Based in Chennai, India.
+- 🎓 B.Sc. Artificial Intelligence student at The New College, Chennai.
+- 🧠 Interested in AI applications, LLMs, NLP, voice interfaces, and automation.
+- 🐍 Mainly work with Python and explore full-stack development.
+- 🛠️ Building **AIVORA**, a cross-platform AI voice assistant, and **IDEA2APP**, an AI-assisted application builder.
+- 🎬 Also have experience in video editing and visual content creation.
+- 📍 Chennai, India.
 
 ## Featured Projects
 
-### AIVORA | Cross-Platform AI Voice Assistant
+### 1. AIVORA | Cross-Platform AI Voice Assistant
 
-[View Source Code](https://github.com/thajmalkhan-tech/AI-VORA)
+[View source code](https://github.com/thajmalkhan-tech/AI-VORA)
 
-A Python voice assistant designed for macOS and Windows.
+A Python desktop voice assistant designed for macOS and Windows, with offline and online AI options.
 
-- Speech recognition with Vosk and voice responses.
+- Voice input with Vosk and an online speech-recognition fallback.
 - Local AI chat using Ollama and Llama 3.2.
-- Online AI conversation using Google Gemini.
+- Online AI conversations and search support using Google Gemini.
 - Tamil and English voice interaction.
-- Application and browser control, persistent memory and text-command mode.
+- App, browser, and selected system controls.
+- Persistent conversation memory and text-command mode.
 
-**Stack:** Python, Vosk, Ollama, Llama 3.2, Gemini
+**Tech:** Python · Vosk · Ollama · Llama 3.2 · Google Gemini
 
-### IDEA2APP | AI Application Builder
+### 2. IDEA2APP | AI Application Builder
 
-[View Source Code](https://github.com/thajmalkhan-tech/IDEA2APP)
+[View source code](https://github.com/thajmalkhan-tech/IDEA2APP)
 
-An AI development project that turns natural language ideas into blueprints and application prototypes.
+An AI-assisted development tool that turns software ideas into structured plans and code prototypes. It also supports importing existing projects for AI-assisted changes.
 
-- Analyse feasibility and project requirements.
-- Generate architecture, code and prototypes.
-- Upload existing projects for redesign.
-- Edit through AI chat, preview and download generated files.
+- Idea feasibility analysis and project requirements.
+- Structured project blueprints and PDF export.
+- AI-assisted code generation and validation.
+- Preview and ZIP export for generated projects.
+- Existing project ZIP import, inspection, and AI-assisted editing.
 
-**Stack:** Python, Flask, HTML, CSS, JavaScript
+**Tech:** Python · Streamlit · Google Gemini API · Pydantic · SQLite · Flask for generated apps
+
+> **Project status:** Both projects are under active development. Check their repositories for current setup details and supported features.
 
 ## Technical Skills
 
-- **Programming:** Python, JavaScript, HTML, CSS, SQL
-- **AI:** LLM integration, prompt engineering, speech recognition, text-to-speech, NLP fundamentals, AI automation
-- **Frameworks:** Flask, Next.js, React
-- **Databases:** MySQL, MongoDB
-- **Tools:** Git, GitHub, Jupyter, PyCharm, Ollama, Vercel, Netlify
+- **Languages:** Python, SQL, JavaScript, HTML, CSS
+- **AI:** LLM integration, prompt engineering, NLP fundamentals, speech recognition, text-to-speech
+- **Frameworks:** Streamlit, Flask, React, Next.js
+- **Databases:** MySQL, SQLite, MongoDB
+- **Tools:** Git, GitHub, Jupyter, PyCharm, Ollama, Netlify, Vercel
+- **Creative tools:** Adobe Photoshop, Premiere Pro, DaVinci Resolve, CapCut, Canva
 
 ## Experience
 
-### Video Editor Intern | Plant Green Inertia
-**May 2025 - June 2025**
+**Video Editor Intern | Plant Green Inertia**  
+May 2025 – June 2025
 
-- Created meme-based marketing and promotional content.
-- Assisted with digital marketing and social media engagement.
-
-## Creative Skills
-
-Video editing, photo editing, graphic design, UI/UX design, digital marketing and social media content.
-
-**Tools:** Adobe Photoshop, Premiere Pro, DaVinci Resolve, CapCut, Canva
-
-[View creative work](https://thajmal-profile.netlify.app/#projects)
+- Created promotional and meme-based video content.
+- Supported digital content and social media work.
 
 ## Education
 
@@ -80,7 +78,7 @@ The New College, Chennai | 2024–2027 (Expected)
 
 ## Certifications
 
-### Claude Academy | Anthropic
+**Anthropic / Claude**
 - Building with the Claude API
 - Claude 101
 - Claude Platform 101
@@ -88,37 +86,38 @@ The New College, Chennai | 2024–2027 (Expected)
 - Claude Code in Action
 - Introduction to Model Context Protocol (MCP)
 
-### IBM
+**IBM**
 - Artificial Intelligence Fundamentals
 - Artificial Intelligence Fundamentals with Capstone Project
 - Communication and Personality Dynamics
 - Problem Solving and Process Control
 - Explorations into Mindfulness
 
-### Other Certifications
+**Other**
 - Adobe Premiere Pro
 - MongoDB Basics for Students
 - Infosys HTML Certificate
 - Flipkart SCOA Warehousing Pre-Assessment
 - Honours Diploma in Computer Application (HDCA) | CSC
 
-[View all certificates](https://thajmal-profile.netlify.app/#certifications)
+[View certificates and creative work on my portfolio](https://thajmal-profile.netlify.app/)
 
-## GitHub Statistics
+## Currently Learning
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=thajmalkhan-tech&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thajmalkhan-tech&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
+- SQL and database design
+- Full-stack application development
+- Practical LLM and AI application workflows
 
-## Open to Work
+## Open to Opportunities
 
-- AI and Python development
-- AI automation and application development
-- Full-stack development
+Interested in internships and entry-level roles in:
+- Python development
+- AI application development
+- AI automation
+- Junior full-stack development
 
-**Preferred mode:** Remote | Internships and entry-level roles
+**Preferred work mode:** Remote or Chennai-based opportunities.
 
 ---
 
-<p align="center">Building useful AI. Solving real problems. Learning every day.</p>
+<p align="center">Building useful software, one project at a time.</p>
