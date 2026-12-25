@@ -24,7 +24,7 @@ I'm a B.Sc. student at The New College, Chennai. I build Python-based AI applica
 
 ### AIVORA | Cross-Platform AI Voice Assistant
 
-[Source code](https://github.com/thajmalkhan-tech/AI-VORA)
+[View Source Code](https://github.com/thajmalkhan-tech/AI-VORA)
 
 A Python voice assistant designed for macOS and Windows.
 
@@ -38,7 +38,7 @@ A Python voice assistant designed for macOS and Windows.
 
 ### IDEA2APP | AI Application Builder
 
-[View repository](https://github.com/thajmalkhan-tech/IDEA2APP)
+[View Source Code](https://github.com/thajmalkhan-tech/IDEA2APP)
 
 An AI development project that turns natural language ideas into blueprints and application prototypes.
 
