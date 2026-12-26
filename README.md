@@ -5,7 +5,7 @@
 I build practical AI applications with Python, local and cloud AI models, and automation. I enjoy turning ideas into working software and learning by building real projects.
 
 <p align="center">
-  <a href="https://thajmal-profile.netlify.app/">Portfolio</a> ·
+  <a href="https://thajmal-khan-portfolio.netlify.app/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/thajmalkhan/">LinkedIn</a>
 </p>
 
@@ -99,7 +99,7 @@ The New College, Chennai | 2024–2027 (Expected)
 - Flipkart SCOA Warehousing Pre-Assessment
 - Honours Diploma in Computer Application (HDCA) | CSC
 
-[View certificates and creative work on my portfolio](https://thajmal-profile.netlify.app/)
+[View certificates and creative work on my portfolio](https://thajmal-khan-portfolio.netlify.app)
 
 ## Currently Learning
 
